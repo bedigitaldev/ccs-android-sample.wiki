@@ -18,7 +18,7 @@ private class MyCallListener implements OnCallListener {
 ```
 Once initial call has ben succesed it will notified onCallStared listener on this section you can open call screen activity.
 
-###Call Screen Activity
+###Outgoing Call Screen Activity
 Create call screen activity implement OnCallStateListener override all implement method
 
 **OnCallEstablished()** indicate call is connected and established on this method you can add timer to start call time and display call session
@@ -80,3 +80,22 @@ To hold call call API endpoint _callClient.setHold();_
 
 5. Unhold Call
 To unhold call call API endpoint _callClient.unHold();_
+
+###Incoming Call Screen Activity
+Create incoming call screen same as outgoing call screen class, this activity intent call by intent filter defined in app manifest if not defined so it’s will not work if incoming call initiated. Please see snippet below.
+
+```xml
+<activity
+    android:name=".IncomingCallScreenActivity"
+    android:allowTaskReparenting="true"
+    android:excludeFromRecents="true"
+    android:exported="true"
+    android:launchMode="singleTask"
+    android:screenOrientation="portrait">
+    <intent-filter android:priority="10">
+        <action android:name="com.android.ccssample.INCALL" />
+        <category android:name="android.intent.category.DEFAULT" />
+    </intent-filter>
+</activity>
+```
+If any invite incoming call initiated it will call intent filter from manifest to open IncomingCallScreen activity.
