@@ -1,7 +1,7 @@
 Lets get started with CCS Sample Android for integrated CCS SDK in your Android code
 
 ##Register Application On CCS Portal Site
-1. First step register your Application to CCS portal <https://ccs.bedidigital.co.id/>.
+1. First step register your Application to CCS portal <https://ccs.bedigital.co.id/>.
 2. Setup Application using certificate from CCS Developer Account
 
 If you're using Android Studio:
