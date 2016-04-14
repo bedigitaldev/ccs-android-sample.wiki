@@ -1,11 +1,11 @@
-##Making A Call 
+##Starting a Client 
 Before making a call please ensure the CCS already started. You can start CCS service with writing some awesome code.
 at this stage, we expect you already completed the following : 
 
 1. CCS UserID and Password (refer to Partner Registration portal document)
 2. CCSAppService already started
 
-###Starting Client
+###Start Client
 ```java
 private void startClient() {
         SharedPreferences sharedPreferences = PreferenceManager.getDefaultSharedPreferences(this);
