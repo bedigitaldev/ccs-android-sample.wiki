@@ -123,4 +123,4 @@ Add your Application service to AndroidManifest.xml
     android:name=".CCSAppService"
     android:exported="true" />
 ```
-That’s it for configuration. Next, let's learn about [Making a call](Making-a-call).
+That’s it for configuration. Next, let's learn about [Making a Call](Making-a-Call).
