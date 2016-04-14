@@ -1,4 +1,3 @@
-##Starting a Client 
 Before making a call please ensure the CCS already started. You can start CCS service with writing some awesome code.
 at this stage, we expect you already completed the following : 
 
