@@ -53,7 +53,7 @@ By default CCS SDK already define the permission inside on SDK the list of pre d
 consider the pre defined SDK permission so you not add for multiple permission again on you project.
 
 ###2. Configure GCM on your project
-CCS SDK need GCM push notification for initiate incoming call this is mandatory incoming call will not work if you ignore this step.
+CCS SDK need GCM push notification for initiate incoming call this is mandatory. Incoming call will not work if you ignore this step.
 for configure GCM into yout project please refer to this official documentation https://developers.google.com/cloud-messaging/android/client
 after you project already setup with GCM now you have GCM token ID for setup initation the CCS SDK.
 
