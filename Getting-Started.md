@@ -91,13 +91,14 @@ public class CCSAppService extends ClientService {
 
 ```
 Create Configuration
-You can configure CCS SDK on this section the configurations like modified SIP transport and setup Partner Certificate
+You can configure CCS SDK on this section the configurations like modified SIP transport and setup Partner Certificate Voice Call service is not enable by default. To enable voice call ```Configuration.enableVoice(true)``` must be set.
 
 ```java
 @Override
 protected Configuration getConfiguration() {
     Configuration configuration = new Configuration(this)
             .certificate(getString(R.string.certificate))
+            .enableVoice(true)
             .transport(Configuration.TRANSPORT_TLS);
     return configuration;
 }
