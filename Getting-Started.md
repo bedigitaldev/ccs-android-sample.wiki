@@ -23,7 +23,7 @@ replace x.x.x with latest build vesion number. example 1.0.1
 Sycn and build Gradle for download the Library dependency
 
 ## Configuring Your Project
-Now that you have CCS SDK added on yout Project, you can begin your configuration process. The first thing we’ll need to do is add some global settings. Open the AndroidManifest.xml file located at the root directory of your project. Let’s add some configuration options.
+Now that you have CCS SDK added on your Project, you can begin your configuration process. The first thing we’ll need to do is add some global settings. Open the AndroidManifest.xml file located at the root directory of your project. Let’s add some configuration options.
 
 ###1. Add Permision on your AndroidManifest.xml
 ```xml
