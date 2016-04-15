@@ -104,3 +104,5 @@ Create incoming call screen same as outgoing call screen class, this activity in
 </activity>
 ```
 If any invite incoming call initiated it will call intent filter from manifest to open IncomingCallScreen activity.
+
+That’s it for making a call. Next, let's learn about [Sending a Instant Message](Sending-a-Instant-Message).
