@@ -1,9 +1,14 @@
-##Setup an App to App Call
+###Setup an App to App Call
 Use the CallClient to start the call onnet or offnet call, pass the number of callee (destination party) to the call method
 to start a call just call this following code:
 
 ```java
 CallClient call = getService().getCallClient(MainActivity.this).onnetCall(number, new MyCallListener());
+```
+###Setup an App to Phone Call
+CCS SDK able to call mobile such as GSM/CDMA and PSTN phone to call App to Phone Call just call this endpoint API
+```java
+CallClient call = getService().getCallClient(MainActivity.this).offnetCall("+622190001234", new MyCallListener());
 ```
 Before call the functions make sure you create call listener to listen the call process
 Call Listener
