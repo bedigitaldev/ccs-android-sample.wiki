@@ -10,6 +10,27 @@ CCS SDK able to call mobile such as GSM/CDMA and PSTN phone to call App to Phone
 ```java
 CallClient call = getService().getCallClient(MainActivity.this).offnetCall("+622190001234", new MyCallListener());
 ```
+
+###Click to Call
+This API is designed to enable anonymous user (without registration) for making call to call center. Username and password are predefined and given to partner after requesting this service. The Destination number also predefined and hardcoded in the application. One dialed number is assigned for each call button. **Contact us if you need this service**.
+
+```java
+getService().getCcsClient().startClickToCall(this, username, password, gcm_token, number, new OnCallListener() {
+    @Override
+    public void onCallStarted() {
+        //Open Call Screen Activity
+        Intent intent = new Intent(LoginActivity.this, OutgoingCallScreenActivity.class);
+        startActivity(intent);
+    }
+
+    @Override
+    public void onCallFailed(ErrorType errorType) {
+        //Show Error Message
+        Toast.makeText(LoginActivity.this, errorType.getDescription(), Toast.LENGTH_LONG).show();
+    }
+});
+```
+
 Before call the functions make sure you create call listener to listen the call process
 Call Listener
 ```java
