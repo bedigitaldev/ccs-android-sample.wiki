@@ -97,6 +97,7 @@ You can configure CCS SDK on this section the configurations like modified SIP t
 @Override
 protected Configuration getConfiguration() {
     Configuration configuration = new Configuration(this)
+            //Replace certificate with your own certificate from CCS Developer Portal
             .certificate(getString(R.string.certificate))
             .enableVoice(true)
             .transport(Configuration.TRANSPORT_TLS);
