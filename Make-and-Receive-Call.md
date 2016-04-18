@@ -101,12 +101,6 @@ To set speaker on/off call API endpont _callClient.setSpeaker(boolean on);_
 3. Set Mute Call
 To set mute call on/off call API endpoint _callClient.muteCall(boolean on);_
 
-4. Hold Call
-To hold call call API endpoint _callClient.setHold();_
-
-5. Unhold Call
-To unhold call call API endpoint _callClient.unHold();_
-
 ###Incoming Call Screen Activity
 Create incoming call screen same as outgoing call screen class, this activity intent call by intent filter defined in app manifest if not defined so it’s will not work if incoming call initiated. Please see snippet below.
 
