@@ -104,7 +104,7 @@ protected Configuration getConfiguration() {
     return configuration;
 }
 ```
-this code will return the following configuration are has setup.
+The above code will return the configuration setup values.
 
 Create service binder. This binder return the local application service that can be called on main activity
 ```java
