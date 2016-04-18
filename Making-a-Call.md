@@ -42,7 +42,7 @@ private class MyCallListener implements OnCallListener {
     }
 }
 ```
-Once initial call has ben succesed it will notified onCallStared listener on this section you can open call screen activity.
+onCallStarted listener will be notified once the call has been succeeded, next you can open call screen activity.
 
 ###Outgoing Call Screen Activity
 Create call screen activity implement OnCallStateListener override all implement method
