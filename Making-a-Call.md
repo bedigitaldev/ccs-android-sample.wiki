@@ -1,6 +1,6 @@
 ###Setup an App to App Call
 Use the CallClient to start the call (onnet or offnet), pass the number of callee (destination party) to the call method.
-To start a call just call this following code:
+To start an onnet call (app to app call) please use the following code:
 
 ```java
 CallClient call = getService().getCallClient(MainActivity.this).onnetCall(number, new MyCallListener());
