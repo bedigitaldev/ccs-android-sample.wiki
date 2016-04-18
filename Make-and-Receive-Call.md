@@ -47,6 +47,30 @@ onCallStarted listener will be notified once the call has been succeeded, next y
 ###Outgoing Call Screen Activity
 Create call screen activity implement OnCallStateListener override all implement method
 
+```java
+class MyCallStateListener implements OnCallStateListener {
+        @Override
+        public void onCallEnded(CallSession calls) {
+            
+        }
+
+        @Override
+        public void onCallEstablished(CallSession calls) {
+
+        }
+
+        @Override
+        public void onCallProgressing(CallSession calls) {
+
+        }
+
+        @Override
+        public void onHold(boolean isHold) {
+
+        }
+    }
+```
+
 **OnCallEstablished()** indicate call is connected and established on this method you can add timer to start call time and display call session
 ```java
 @Override
