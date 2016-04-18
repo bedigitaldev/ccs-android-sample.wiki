@@ -31,7 +31,7 @@ Now that you have CCS SDK added on your Project, you can begin your configuratio
 	<uses-permission android:name="android.permission.INTERNET" />
 </manifest>
 ```
-By default CCS SDK already defined the required permissions inside on SDK such as the following:
+By default CCS SDK already defined the required permissions such as the following:
 
 ```xml
 <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
@@ -50,7 +50,7 @@ By default CCS SDK already defined the required permissions inside on SDK such a
 <uses-permission android:name="android.permission.READ_PHONE_STATE" />
 <uses-permission android:name="android.permission.WRITE_SETTINGS" />
 ```
-consider the pre defined SDK permission so you not add for multiple permission again on you project.
+Please aware not to reduplicate the same permission in your project.
 
 ###2. Configure GCM on your project
 CCS SDK need GCM push notification for initiate incoming call this is mandatory. Incoming call will not work if you ignore this step.
