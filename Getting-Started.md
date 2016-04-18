@@ -31,7 +31,7 @@ Now that you have CCS SDK added on your Project, you can begin your configuratio
 	<uses-permission android:name="android.permission.INTERNET" />
 </manifest>
 ```
-By default CCS SDK already define the permission inside on SDK the list of pre defined permission are.
+By default CCS SDK already defined the required permissions inside on SDK such as the following:
 
 ```xml
 <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
