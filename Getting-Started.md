@@ -90,8 +90,8 @@ public class CCSAppService extends ClientService {
 }
 
 ```
-Create Configuration
-You can configure CCS SDK on this section the configurations like modified SIP transport and setup Partner Certificate Voice Call service is not enable by default. To enable voice call ```Configuration.enableVoice(true)``` must be set.
+Create Configuration.
+You can configure CCS SDK on this section. The configurations like modified SIP transport and setup Partner Certificate Voice Call service are not enable by default. To enable voice call ```Configuration.enableVoice(true)``` must be set.
 
 ```java
 @Override
