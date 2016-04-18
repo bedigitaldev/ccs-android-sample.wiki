@@ -21,7 +21,7 @@ private void startClient() {
 * **password** : Password that you get from CCS Developer Portal
 * **gcm_token** : GCM registration token
 
-by call this function to start the client
+Call this function to start the client
 ```java
  getService().startCcsClient(username, password, gcm_token, callback);
 ``` 
