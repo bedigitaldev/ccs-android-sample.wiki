@@ -1,12 +1,13 @@
 ###Setup an App to App Call
 Use the CallClient to start the call (onnet or offnet), pass the number of callee (destination party) to the call method.
-To start an onnet call (app to app call) please use the following code:
-
+To start an onnet call (app to app call) please use the following code: 
+for App to App call use user_id for calling
 ```java
-CallClient call = getService().getCallClient(MainActivity.this).onnetCall(number, new MyCallListener());
+CallClient call = getService().getCallClient(MainActivity.this).onnetCall(user_id, new MyCallListener());
 ```
 ###Setup an App to Phone Call
 CCS SDK enable the user for calling to Legacy phone number such as Mobile or PSTN MDN. Please use this endpoint API accordingly. App to Phone Call service is not open by default, please call our Sales team to acquire this service.
+for App to Phone use phone number for calling
 ```java
 CallClient call = getService().getCallClient(MainActivity.this).offnetCall("+622190001234", new MyCallListener());
 ```
