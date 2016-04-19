@@ -21,7 +21,7 @@ protected Configuration getConfiguration() {
 ```java
 private void send(){
         String from = getService().getCcsClient().getConfiguration().getUserId();
-        String to = user;
+        String to = user_id;
         String text = "Hello word";
 
         /* Call SDK to send message */
