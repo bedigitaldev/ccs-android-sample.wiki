@@ -20,7 +20,7 @@ Modify your build.gradle to include:
         compile 'com.bedigital:ccs-android-client-sdk:x.x.x'
     }
 
-replace x.x.x with latest build vesion number. example 1.0.1
+replace x.x.x with latest build vesion number. example 1.0.2
 Sycn and build Gradle for download the Library dependency
 
 ## Configuring Your Project
