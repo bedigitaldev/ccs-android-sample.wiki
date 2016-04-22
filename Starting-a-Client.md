@@ -42,4 +42,4 @@ class MyCallBack implements CallbackResults {
     }
 ```
 
-That’s it for starting a client. Next, let's learn about [Making a Call](Making-a-Call).
+That’s it for starting a client. Next, let's learn about [Make and Receive Call](Make-and-Receive-Call).
