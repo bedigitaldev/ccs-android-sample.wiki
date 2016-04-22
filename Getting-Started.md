@@ -101,7 +101,6 @@ protected Configuration getConfiguration() {
             //Replace certificate with your own certificate from CCS Developer Portal
             .certificate(getString(R.string.certificate))
             .enableVoice(true)
-            .transport(Configuration.TRANSPORT_TLS);
     return configuration;
 }
 ```
